@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Registro de habitos de estudio</title> 
+        <!--vinculacion correcta del CSS flask--> 
+        
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
+        
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>Registro de hábitos de estudio</h1> 
+            </header>
+            <main>
+                <!--el formulario apunta a la ruta /procesar con el metodo POST-->
+                <form action= "/procesar" method="post" > 
+                    <label for="nombre">Nombre del estudiante</label> 
+                    <input type="text" id="nombre" name= "nombre" required placeholder="Escribe el nombre completo">  
+                    
+                    <label for="ape">Escribe tus apellidos</label>   
+                    <input type="text" id="ape" name= "apellido" required placeholder="Escribe tus apellidos"> 
+                    
+                    
+
+                    <label for="asignatura">Asignatura princpal</label> 
+                    <select name="asignatura" id="asignatura">
+                        <option value="">Selecciona una opcion </option> 
+                        <option value="Inglés">inglés</option> 
+                        <option value="Humanidades">Humanidades</option> 
+                        <option value="Matemáticas"> Matemáticas</option>  
+                    </select> 
+
+                    <label for="horas ">Horas dedicadas a la semana </label>  
+                    <input type="number" id="horas" name= "horas" min="1" max="40" required placeholder= "Ej.5">   
+                    <br>
+                    <label for="comenta">Comentarios</label> 
+                    <textarea name="comenta" id="comenta" required placeholder="comentario"></textarea> 
+                    <br> 
+                    <button type="submit">Enviar comentario</button> 
+                    
+
+                    
+                    
+                    
+                    <button type="reset">Limpiar</button> 
+                    
+
+                
+                </form> 
+            </div>  
+
+    </body> 
+</html> 

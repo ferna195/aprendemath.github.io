@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado del registro</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
+        
+</head>
+<body>
+    <div class="container">
+        <h1>Datos registrados con éxito</h1> 
+        <p><strong>Estudiante:</strong> {{nombre}}</p> 
+        <p><strong>Apellidos: </strong> {{ape}}</p> 
+        <p><strong>Asignatura analizada:</strong> {{asig}}</p>
+        <p><strong>Horas de estudio semanales:</strong> {{horas}}</p>   
+        <p><strong>Comentarios: </strong>{{comenta}} </p> 
+
+        
+
+        <br>
+        <a href="{{ url_for('index')}}"><button type="button">Registrar otro estudiante</button></a>
+    </div>
+</body>
+</html>
